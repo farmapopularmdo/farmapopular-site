@@ -88,7 +88,7 @@
                 <img src="https://i.postimg.cc/3NP3nbFb/1.png" class="d-block w-100" alt="...">
             </div>
             <div class="carousel-item">
-                <img src="https://i.postimg.cc/JhRNKRxv/2.png" class="d-block w-100" alt="...">
+                <img src="https://i.postimg.cc/Ghxckzsz/Tabloide-de-ofertas-para-supermercado-vermelho-chamativo-documento-a4-1.png" class="d-block w-100" alt="...">
             </div>
             <div class="carousel-item">
                 <img src="https://i.postimg.cc/Ghxckzsz/Tabloide-de-ofertas-para-supermercado-vermelho-chamativo-documento-a4-1.png" class="d-block w-100" alt="...">
