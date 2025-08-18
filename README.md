@@ -256,4 +256,7 @@
         document.addEventListener('keyup', closeMenuOnEscape);
     </script>
 </body>
-</html>
+</html>git init
+git add .
+git commit -m "Versão inicial do site da Farma Popular"
+
